@@ -1,9 +1,11 @@
 <!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>Escala Villaz · Casa Clareia</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,700;1,600&family=Oswald:wght@400;500&display=swap">
 <style>
+@font-face { font-family: 'Nexa'; font-weight: 300; font-style: normal; font-display: swap; src: url('fonts/nexa-light.otf') format('opentype'); }
+@font-face { font-family: 'Nexa'; font-weight: 400; font-style: normal; font-display: swap; src: url('fonts/nexa-regular.otf') format('opentype'); }
+@font-face { font-family: 'Nexa'; font-weight: 600 700; font-style: normal; font-display: swap; src: url('fonts/nexa-bold.otf') format('opentype'); }
+@font-face { font-family: 'Lunema'; font-weight: 400 700; font-style: normal; font-display: swap; src: url('fonts/lunema-bold.otf') format('opentype'); }
 /* Escala individual de UMA imobiliária (gerada a partir de escala-imobiliaria.template.html — não edite os 3 arquivos finais à mão,
    edite o template e rode gerar-escalas.ps1). Mesmo layout da escala geral: faixas cheias (marca → oferta → frase), cards creme, cantos retos. */
 :root {
@@ -19,10 +21,11 @@
   --aux: #f7931d;
   --villaz: #120c20;
   --costasul: #3bb54a;
+  --ygara: #2c4a4a;
   --c: var(--villaz);
   --lh: 64px;   /* altura do logo da imobiliária no topo */
-  --campanha: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
-  --selo: 'Oswald', 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif;
+  --campanha: 'Nexa', 'Helvetica Neue', Arial, sans-serif;
+  --selo: 'Lunema', 'Nexa', 'Helvetica Neue', Arial, sans-serif;
   --gutter-l: max(32px, env(safe-area-inset-left, 0px));
   --gutter-r: max(32px, env(safe-area-inset-right, 0px));
   color-scheme: light;
@@ -37,7 +40,7 @@ h1, h2, h3, p { margin: 0; }
 .marca .logo { height: 100px; width: auto; filter: brightness(0) invert(1); }
 .marca .t { text-align: right; }
 .marca .sobre { font-size: 11px; letter-spacing: .3em; text-transform: uppercase; margin-bottom: 10px; }
-.marca .selo { font-family: var(--selo); font-weight: 400; font-size: 28px; line-height: 1.2; letter-spacing: .04em; text-transform: uppercase; }
+.marca .selo { font-family: var(--selo); font-weight: 400; font-size: 24px; line-height: 1.2; letter-spacing: .04em; text-transform: uppercase; }
 /* modo "topo": logo da imobiliária no canto direito do topo, alinhado ao logo Clareia; textos no meio */
 .marca .parceiro { display: none; }
 .topo .marca .in { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 14px 24px; }
@@ -74,7 +77,7 @@ section .in { padding-block: 32px; }
 .dia { background: var(--creme); color: var(--petroleo-profundo); padding: 12px 10px 14px; border-top: 10px solid var(--c); min-width: 0; }
 .dia.hoje { outline: 3px solid var(--sol); outline-offset: 0; }
 .dia .ds { font-size: 11px; letter-spacing: .2em; text-transform: uppercase; }
-.dia .dn { font-family: var(--selo); font-size: 34px; line-height: 1; margin-top: 2px; }
+.dia .dn { font-family: var(--selo); font-size: 26px; line-height: 1; margin-top: 2px; }
 .dia .dm { font-size: 13px; font-weight: 700; text-transform: uppercase; margin-top: 6px; }
 .dia .hj { font-size: 10px; letter-spacing: .2em; text-transform: uppercase; color: var(--laranja); font-weight: 700; margin-top: 4px; }
 
@@ -90,7 +93,7 @@ section .in { padding-block: 32px; }
 /* quadro "Horários vagos": um botão por dia com vaga; tocar leva ao campo do nome */
 .vagos { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
 button.vg { display: block; width: 100%; min-width: 0; text-align: left; font: 400 14px/1.3 var(--campanha); text-transform: none; letter-spacing: 0; background: var(--creme); color: var(--petroleo-profundo); border-top: 7px solid var(--c); padding: 8px 10px 10px; }
-.vg .vd { display: block; font-family: var(--selo); font-size: 24px; line-height: 1; }
+.vg .vd { display: block; font-family: var(--selo); font-size: 19px; line-height: 1; }
 .vg .vw { display: block; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; margin-top: 3px; }
 .vg .vh { display: block; font-weight: 700; margin-top: 6px; }
 .vagos .vz { grid-column: 1 / -1; background: var(--creme); color: var(--petroleo-profundo); padding: 14px 16px; font-weight: 600; font-size: 15px; }
@@ -99,7 +102,7 @@ button.vg { display: block; width: 100%; min-width: 0; text-align: left; font: 4
 .estado { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); z-index: 20; width: max-content; max-width: calc(100% - 32px); background: var(--creme); color: var(--petroleo-profundo); font-size: 14px; font-weight: 600; line-height: 1.3; padding: 10px 16px; border-top: 4px solid var(--laranja); box-shadow: 0 6px 20px rgba(0,0,0,.35); }
 
 .mes { margin-bottom: 28px; }
-.mes h3 { font-family: var(--selo); font-weight: 400; font-size: 30px; text-transform: uppercase; letter-spacing: .04em; margin-bottom: 10px; }
+.mes h3 { font-family: var(--selo); font-weight: 400; font-size: 25px; text-transform: uppercase; letter-spacing: .04em; margin-bottom: 10px; }
 .mes h3 small { font-family: var(--campanha); font-size: 14px; letter-spacing: .1em; color: var(--azul-bruma); margin-left: 12px; }
 .grade { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; }
 .grade .cab { font-size: 11px; letter-spacing: .15em; text-transform: uppercase; color: var(--azul-bruma); padding: 4px 2px 6px; }
@@ -108,7 +111,7 @@ button.vg { display: block; width: 100%; min-width: 0; text-align: left; font: 4
 .cel.outro { background: rgba(255,239,215,.08); color: var(--azul-bruma); border-top-color: rgba(255,239,215,.12); }
 .cel.passado { opacity: .45; }
 .cel.hoje { outline: 3px solid var(--sol); outline-offset: -3px; }
-.cel .n { font-family: var(--selo); font-size: 20px; line-height: 1; }
+.cel .n { font-family: var(--selo); font-size: 16px; line-height: 1; }
 .cel .i { font-size: 11px; font-weight: 700; text-transform: uppercase; line-height: 1.15; margin-top: 5px; overflow-wrap: anywhere; }
 .legenda { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-bottom: 18px; font-size: 14px; }
 .legenda span::before { content: ""; display: inline-block; width: 14px; height: 14px; background: var(--c); margin-right: 8px; vertical-align: -2px; }
@@ -130,7 +133,7 @@ textarea { width: 100%; max-width: 100%; margin-top: 10px; min-height: 180px; fo
   .turnos .grade { grid-template-columns: minmax(0, 1fr); gap: 6px; }
   .turnos .grade .cab, .turnos .cel.vazio, .turnos .cel.outro, .turnos .legenda .outro { display: none; }
   .turnos .cel { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 4px 14px; align-items: end; min-height: 0; padding: 10px 12px 12px; }
-  .turnos .cel .n { grid-column: 1; grid-row: 1; font-size: 26px; }
+  .turnos .cel .n { grid-column: 1; grid-row: 1; font-size: 21px; }
   .turnos .cel .w { display: block; grid-column: 1; grid-row: 2; align-self: start; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }
   .turnos .cel .tn { grid-column: 2; display: flex; align-items: baseline; gap: 10px; margin-top: 0; }
   .turnos .cel .tn .hr { flex: none; width: 28px; font-size: 12px; }
@@ -147,7 +150,7 @@ textarea { width: 100%; max-width: 100%; margin-top: 10px; min-height: 180px; fo
   .topo .marca .parceiro img { height: calc(var(--lh) * .68); }
   .topo .marca .t { grid-column: 1 / -1; grid-row: 2; }
   :root { --gutter-l: max(20px, env(safe-area-inset-left, 0px)); --gutter-r: max(20px, env(safe-area-inset-right, 0px)); }
-  .marca .selo { font-size: 22px; }
+  .marca .selo { font-size: 19px; }
   .marca .logo { height: 64px; }
   .cel { min-height: 60px; padding: 5px 4px 6px; }
   .cel .i { font-size: 9px; }
@@ -171,7 +174,7 @@ textarea { width: 100%; max-width: 100%; margin-top: 10px; min-height: 180px; fo
 </div></div>
 
 <div class="oferta"><div class="in">
-  <h1>Das 10h às 19h, a cada 4 dias, a partir de sexta, 06/11</h1>
+  <h1>Das 10h às 19h, a cada 4 dias até 12/12; a partir de 20/12, a cada 8 dias</h1>
 </div></div>
 
 <div class="frase"><div class="in">
@@ -332,9 +335,9 @@ textarea { width: 100%; max-width: 100%; margin-top: 10px; min-height: 180px; fo
   <div class="sec-t">Seus dias no plantão</div>
   <div class="regra">
     <img class="" src="data:image/webp;base64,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" alt="Villaz Negócios Imobiliários">
-    <div><b>Villaz Negócios Imobiliários</b><span>Um plantão a cada 4 dias, a partir de sexta, 06/11 (revezando com a Costa Sul nos dias intercalados da Auxiliadora).</span></div>
+    <div><b>Villaz Negócios Imobiliários</b><span>Um plantão a cada 4 dias, de sexta, 06/11, até sábado, 12/12. A partir de domingo, 20/12, um a cada 8 dias: a Ygara fica com os outros dias intercalados (desde 16/12).</span></div>
   </div>
-  <div class="hor"><div><b>Horário</b> 10h às 19h</div><div class="so-turnos"><b>Corretores</b> dois por plantão, um às 10h e outro às 14h</div><div><b>Revezamento</b> Auxiliadora Predial dia sim, dia não; Costa Sul Imóveis nos outros dias intercalados</div><div><b>Local</b> avenida em frente ao condomínio Clareia Barrinha</div></div>
+  <div class="hor"><div><b>Horário</b> 10h às 19h</div><div class="so-turnos"><b>Corretores</b> dois por plantão, um às 10h e outro às 14h</div><div><b>Revezamento</b> Auxiliadora Predial dia sim, dia não; Costa Sul Imóveis e Ygara Imóveis nos outros dias intercalados</div><div><b>Local</b> avenida em frente ao condomínio Clareia Barrinha</div></div>
 </div></section>
 
 <section><div class="in">
@@ -380,7 +383,8 @@ textarea { width: 100%; max-width: 100%; margin-top: 10px; min-height: 180px; fo
   var IMO = [
     { n: 'Auxiliadora Predial', s: 'AUXI' },
     { n: 'Villaz Negócios Imobiliários', s: 'Villaz' },
-    { n: 'Costa Sul Imóveis', s: 'Costa Sul' }
+    { n: 'Costa Sul Imóveis', s: 'Costa Sul' },
+    { n: 'Ygara Imóveis', s: 'Ygara' }
   ];
   var SEL = IMO[1];
   var DS = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'];
@@ -388,12 +392,16 @@ textarea { width: 100%; max-width: 100%; margin-top: 10px; min-height: 180px; fo
   var MESES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
 
   function dias(a, b) { return Math.round((a - b) / 86400000); }
+  var YG = new Date(2026, 11, 16);              // quarta, 16/12/2026: primeiro plantão da Ygara
   // Regra geral: dia 0, 2, 4... = Auxiliadora; dias ímpares alternam Villaz (1, 5, 9...) e Costa Sul (3, 7, 11...).
+  // Desde 16/12 a Ygara ocupa um a cada dois dias da Villaz (cada uma fica com um plantão a cada 8 dias).
   function quem(d) {
     var i = dias(d, INICIO);
     if (i < 0) return null;
     if (i % 2 === 0) return IMO[0];
-    return (((i - 1) / 2) % 2 === 0) ? IMO[1] : IMO[2];
+    if (((i - 1) / 2) % 2 === 1) return IMO[2];
+    var j = dias(d, YG);
+    return (j >= 0 && j % 8 === 0) ? IMO[3] : IMO[1];
   }
   function dd(n) { return (n < 10 ? '0' : '') + n; }
   function mesmo(a, b) { return a.getFullYear() === b.getFullYear() && a.getMonth() === b.getMonth() && a.getDate() === b.getDate(); }
@@ -496,7 +504,7 @@ textarea { width: 100%; max-width: 100%; margin-top: 10px; min-height: 180px; fo
       }
       linhas.push(l);
     }
-    linhas.push('', 'Um plantão a cada 4 dias, a partir de sexta, 06/11 (revezando com a Costa Sul nos dias intercalados da Auxiliadora).');
+    linhas.push('', 'Um plantão a cada 4 dias, de sexta, 06/11, até sábado, 12/12. A partir de domingo, 20/12, um a cada 8 dias: a Ygara fica com os outros dias intercalados (desde 16/12).');
     ta.value = linhas.join('\n');
   }
   texto();
